@@ -1,0 +1,28 @@
+#include <iostream>
+using namespace std;
+
+// Function that modifies a number via pointer
+void changewithpointer(int* ptr) {
+    *ptr += 10;   // add 10 to the value pointed to
+}
+
+// Function that modifies a number via reference
+void changewithreference(int& ref) {
+    ref *= 2;     // multiply the referenced value by 2
+}
+
+int main() {
+    int num = 5;
+
+    cout << "Original value of num: " << num << endl;
+
+    // Call function using pointer
+    changewithpointer(&num);
+    cout << "Value after changewithpointer(): " << num << endl;
+
+    // Call function using reference
+    changewithreference(num);
+    cout << "Value after changewithreference(): " << num << endl;
+
+    return 0;
+}
